@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Nguyen Van A",
+      "age": 20,
+      "grade": "CNTT2"
+    },
+    {
+      "id": 3,
+      "name": "Le Van C",
+      "age": 19,
+      "grade": "CNTT3"
+    },
+    {
+      "id": 4,
+      "name": "Pham Thi D",
+      "age": 22,
+      "grade": "CNTT1"
+    },
+    {
+      "id": 5,
+      "name": "Hoang Van E",
+      "age": 20,
+      "grade": "CNTT2"
+    },
+    {
+      "name": "ÁDF",
+      "age": 1,
+      "grade": "CNTT2",
+      "id": 6
+    }
+  ]
+}
